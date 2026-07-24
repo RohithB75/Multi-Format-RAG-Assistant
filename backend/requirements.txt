@@ -1,0 +1,22 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+pydantic==2.9.2
+
+# Document parsing
+pdfplumber==0.11.4
+pytesseract==0.3.13
+pdf2image==1.17.0
+python-docx==1.1.2
+pandas==2.2.3
+openpyxl==3.1.5
+
+# Embeddings + vector store
+sentence-transformers==3.1.1
+chromadb==0.5.15
+
+# Re-ranking (cross-encoder is bundled with sentence-transformers)
+# LLM: Ollama (local llama3.2) via HTTP API, no extra client needed
+
+requests==2.32.3
+tqdm==4.66.5
