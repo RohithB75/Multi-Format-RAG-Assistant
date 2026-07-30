@@ -69,7 +69,7 @@ Open the Streamlit URL, upload a document, and ask questions.
 - `GET /sources` — list ingested document names
 - `DELETE /reset` — clear all ingested documents
 
-## Notes / things to extend for a resume writeup
+## Future updates
 - Swap Ollama for Claude/OpenAI API by replacing `generator.py`'s
   `_ollama_generate` — the rest of the pipeline (retrieval, re-ranking,
   citations) is provider-agnostic.
